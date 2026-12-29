@@ -1,0 +1,329 @@
+{
+"greet1": [
+[
+0.0,
+1.69,
+"Hi! You've reached Nora..."
+],
+[
+1.94,
+2.63,
+"and Wren!"
+],
+[
+2.93,
+3.97,
+"Leave us a message."
+]
+],
+"greet2": [
+[
+0.0,
+1.7,
+"Hi! You've reached Nora."
+],
+[
+2.6,
+3.44,
+"Leave a message."
+]
+],
+"june_msg": [
+[
+0.0,
+1.71,
+"Nora, it's June."
+],
+[
+2.41,
+5.23,
+"I got your messages. All eleven of them."
+],
+[
+6.33,
+11.16,
+"I don't... okay. I don't know how to say this, so I'm just going to say it."
+],
+[
+11.96,
+13.88,
+"You keep talking about the baby."
+],
+[
+14.88,
+17.18,
+"Nora... you don't have a baby."
+],
+[
+18.78,
+22.05,
+"You've never had a baby. You live alone in that house."
+],
+[
+23.15,
+29.07,
+"And there is something crying, in the background, of every single message."
+],
+[
+30.47,
+34.99,
+"I'm getting in the car right now. Get out of the house. Do not go back upstairs."
+],
+[
+35.79,
+39.19,
+"And whatever it's asking for... stop feeding it."
+]
+],
+"june_road": [
+[
+0.0,
+2.31,
+"Nora, pick up. Please, pick up."
+],
+[
+2.81,
+8.93,
+"I'm still on the highway. I'm twenty minutes away. Just... don't open the door for anyone, okay?"
+]
+],
+"june_car1": [
+[
+0.0,
+4.0,
+"Nora! Nora, get in! Get in the car!"
+]
+],
+"june_car2": [
+[
+0.0,
+0.8,
+"Oh my god."
+],
+[
+1.1,
+3.91,
+"What is that? Nora... what is that?"
+]
+],
+"june_end1": [
+[
+0.0,
+1.91,
+"Shh. Shh, shh, shh."
+],
+[
+2.81,
+3.67,
+"There we are."
+]
+],
+"june_end2": [
+[
+0.0,
+1.87,
+"She's just hungry, Nora."
+]
+],
+"june_end3": [
+[
+0.0,
+3.74,
+"I can't believe... you almost left her behind."
+]
+],
+"it_june": [
+[
+0.0,
+1.71,
+"Nora, it's June."
+]
+],
+"it_baby": [
+[
+0.0,
+2.11,
+"You... have a baby."
+]
+],
+"it_up": [
+[
+0.0,
+1.13,
+"Go back upstairs."
+]
+],
+"it_feed": [
+[
+0.0,
+0.76,
+"Feed it."
+]
+],
+"it_door": [
+[
+0.0,
+0.51,
+"Nora?"
+],
+[
+1.31,
+2.02,
+"It's June."
+],
+[
+3.02,
+4.09,
+"Open the door."
+]
+],
+"it_door2": [
+[
+0.0,
+0.5,
+"Nora."
+],
+[
+1.0,
+2.07,
+"Open the door."
+],
+[
+2.42,
+3.49,
+"Open the door."
+],
+[
+3.69,
+4.76,
+"Open the door."
+]
+],
+"it_car": [
+[
+0.0,
+1.72,
+"I'm getting in the car right now."
+]
+],
+"it_nora": [
+[
+0.0,
+1.2,
+"You've reached Nora."
+]
+],
+"it_wren": [
+[
+0.0,
+0.68,
+"And Wren."
+]
+],
+"it_shh": [
+[
+0.0,
+0.89,
+"Shh. Shh, shh."
+]
+],
+"it_drink": [
+[
+0.0,
+0.66,
+"Drink."
+]
+],
+"it_mama": [
+[
+0.0,
+0.6,
+"Mama?"
+]
+],
+"it_more": [
+[
+0.0,
+0.43,
+"More."
+]
+],
+"it_stay": [
+[
+0.0,
+1.58,
+"Mama, don't go."
+]
+],
+"tape1": [
+[
+0.0,
+1.96,
+"Is this thing... okay."
+],
+[
+2.46,
+6.82,
+"My name's Ray Dolan. It's, uh, nineteen eighty seven."
+],
+[
+7.52,
+13.39,
+"Listen to me. It's blind. They hatch blind. It finds you by the sound you make."
+],
+[
+14.19,
+20.7,
+"So when it comes close... you don't move. You don't breathe. You let it go right on past you."
+]
+],
+"tape2": [
+[
+0.0,
+2.11,
+"The doctor says there was never any baby."
+],
+[
+2.81,
+5.87,
+"I said, well then, who's been drinking the milk?"
+],
+[
+7.07,
+10.26,
+"There's a man's coat in the hall. I don't know whose it is."
+],
+[
+11.16,
+12.37,
+"I think I had a husband."
+]
+],
+"tape3": [
+[
+0.0,
+1.83,
+"If you found this... then you're me."
+],
+[
+2.83,
+4.93,
+"And you've made it down here before."
+],
+[
+6.13,
+11.29,
+"When the last one stops crying, it won't need to pretend anymore. It's going to open its eyes."
+],
+[
+12.09,
+12.97,
+"Don't look at it."
+],
+[
+13.47,
+14.42,
+"Just run."
+]
+]
+}

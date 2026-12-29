@@ -1,0 +1,18 @@
+{
+  "name": "night-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NIGHT FEED - a first-person 3D horror game that runs in the browser.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tools/playtest.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/reenie-beanie": "^6.0.0",
+    "@fontsource/special-elite": "^6.0.0",
+    "@fontsource/vt323": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}
